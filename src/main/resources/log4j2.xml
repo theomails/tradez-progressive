@@ -9,6 +9,9 @@
 		<Logger name="net.progressit.tradez" level="debug">
 			<AppenderRef ref="app_stdout" />
 		</Logger>
+		<Logger name="net.progressit.progressive" level="warn">
+			<AppenderRef ref="app_stdout" />
+		</Logger>
 		<Root level="info">
 			<AppenderRef ref="app_stdout" />
 		</Root>
